@@ -1,0 +1,10 @@
+#virtual environment
+backend/env/
+#python
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+#images test
+images-test
